@@ -1,0 +1,3 @@
+[console_scripts]
+pyClean = jAGBS.tools:PyClean
+updateRequirements = jAGBS.tools:WriteRequirements
