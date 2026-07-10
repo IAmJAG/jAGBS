@@ -1,5 +1,6 @@
 README.md
 pyproject.toml
+src/jAGBS/__helpers.py
 src/jAGBS/__logger.py
 src/jAGBS/bootstrap.py
 src/jAGBS.egg-info/PKG-INFO

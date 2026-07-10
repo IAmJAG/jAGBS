@@ -18,9 +18,10 @@ def hook():
     setattr(builtins, "LF", "\n")
 
     setattr(builtins, "EMPTY", "")
-    setattr(builtins, "EMPTYLIST", [])
-    setattr(builtins, "EMPTYDICT", {})
+    setattr(builtins, "EMPTYLIST", list())
+    setattr(builtins, "EMPTYDICT", dict())
     setattr(builtins, "EMPTYSET", set())
+    setattr(builtins, "EMPTYTUPLE", tuple())
 
     # constants ========================================================================
     from .__logger import critical, debug, error, fatal, info, log, warning

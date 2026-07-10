@@ -9,6 +9,7 @@ EMPTY: str
 EMPTYLIST: list
 EMPTYDICT: dict
 EMPTYSET: set
+EMPTYTUPLE: tuple
 TABSIZE: int
 TAB: str 
 LF: str
